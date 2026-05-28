@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Speech/Mind Circle representing AI Assist -->
+    <path
+        android:fillColor="#ECE6F0"
+        android:pathData="M54,24A30,30 0,1 0,84,54A30,30 0,0 0,54,24z" />
+    <!-- Big Bold check mark + list arcs overlaid -->
+    <path
+        android:fillColor="#4F378B"
+        android:pathData="M49.2,63.6L37.8,52.2L42,48L49.2,55.2L66,38.4L70.2,42.6z" />
+</vector>
